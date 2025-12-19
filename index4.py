@@ -1,0 +1,21 @@
+# Strings Slicing and Operations on Strings in Python
+
+fruit = "Mangoes"
+print(fruit[:5])
+print(fruit[1:4])
+print(fruit[2:])
+print(fruit[-4:-1])
+print(fruit[-5:])
+print(fruit[:-2])
+print(fruit[:])
+print(fruit[-1])
+print(fruit[-2])
+print(fruit[0])
+print(fruit[1])
+print(fruit[2])
+print(fruit[3])
+print(fruit[4])
+print(fruit[5])
+print(fruit[6])
+print(fruit + " are my favorite fruit")
+print(fruit * 3)
